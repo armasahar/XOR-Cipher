@@ -1,0 +1,27 @@
+{
+  "name": "xor-cipher",
+  "version": "1.0.0",
+  "description": "XOR Cipher Algorithm for encypting or decrpting any message",
+  "keywords": [
+    "xor",
+    "cipher",
+    "cipher-utils",
+    "encrypt",
+    "decrypt"
+  ],
+  "homepage": "https://github.com/armasahar/XOR-Cipher#readme",
+  "bugs": {
+    "url": "https://github.com/armasahar/XOR-Cipher/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/armasahar/XOR-Cipher.git"
+  },
+  "license": "MIT",
+  "author": "Arma Sahar arma@code.in",
+  "type": "module",
+  "main": "Encryption.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
